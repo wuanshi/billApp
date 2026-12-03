@@ -1,0 +1,40 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#F3EEE6"
+    },
+    {
+      "name": "page_bg",
+      "value": "#F3EEE6"
+    },
+    {
+      "name": "card",
+      "value": "#FFFBF5"
+    },
+    {
+      "name": "ink",
+      "value": "#1E1A16"
+    },
+    {
+      "name": "muted",
+      "value": "#8A8178"
+    },
+    {
+      "name": "line",
+      "value": "#E4DCD0"
+    },
+    {
+      "name": "expense",
+      "value": "#D4533A"
+    },
+    {
+      "name": "income",
+      "value": "#1E7A4D"
+    },
+    {
+      "name": "chip",
+      "value": "#E7E0D6"
+    }
+  ]
+}

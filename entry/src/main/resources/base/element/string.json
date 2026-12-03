@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "记账、识别小票、导入表格"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "记账"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "简记"
+    }
+  ]
+}
